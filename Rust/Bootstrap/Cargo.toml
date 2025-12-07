@@ -14,7 +14,7 @@ clap = { git = "https://github.com/RinLovesYou/clap", features = ["derive"] }
 libc = "0.2.155"
 dobby-rs = { git = "https://github.com/RinLovesYou/dobby-rs" }
 libc-stdhandle = "0.1.0"
-netcorehost = "0.17.0"
+netcorehost = "0.19.0"
 exe = "0.5.6"
 md5 = "0.7.0"
 
